@@ -30,8 +30,10 @@ count_if([[Result,Args]|Lines], Sum) :-
     ;   count_if(Lines, Sum)  % If false, no addition
     ).
 
+% use the first Arg as startvalue for accumulator
 check_calc(Result, [Arg|Args]):-
     check_calc(Result, Arg, Args).
+% terminate check
 check_calc(Result, Result, []).
 check_calc(TargetResult, CurrentResult, [Arg|Rest]):-
     Sum is CurrentResult + Arg, % Evaluate the sum
