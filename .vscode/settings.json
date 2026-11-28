@@ -3,5 +3,6 @@
     "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
     // Solutions open inputs relative to the repo root.
     "python.terminal.executeInFileDir": false,
-    "python.terminal.activateEnvironment": true
+    "python.terminal.activateEnvironment": true,
+    "python.terminal.useEnvFile": true
 }
