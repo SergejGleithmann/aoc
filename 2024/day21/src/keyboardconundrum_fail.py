@@ -2,10 +2,10 @@
 from functools import cache
 
 
-with open("aoc/2024/day21/resources/data.txt", "r") as file:
+with open("2024/day21/resources/data.txt", "r") as file:
     data = file.readlines()
 
-""" with open("aoc/2024/day21/resources/test.txt", "r") as file:
+""" with open("2024/day21/resources/test.txt", "r") as file:
     data = file.readlines() """
 
 N = {str(i + 1): i % 3 + 1 + (i // 3) * 1j + 1j for i in range(9)}

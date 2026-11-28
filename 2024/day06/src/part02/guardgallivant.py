@@ -2,7 +2,7 @@ from copy import copy
 import time
 from typing import Any, Callable, List, Set, Tuple
 
-with open("aoc/2024/day06/resources/data.txt", "r") as file:
+with open("2024/day06/resources/data.txt", "r") as file:
     data = file.readlines()
 
 

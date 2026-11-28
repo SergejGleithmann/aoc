@@ -3,7 +3,7 @@ library(stringr)
 library(purrr)
 
 df <- read.csv(
-  "aoc/2025/day01/resources/input.txt",
+  "2025/day01/resources/input.txt",
   sep = ",",
   header = FALSE,
   stringsAsFactors = FALSE

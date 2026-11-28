@@ -49,7 +49,7 @@
        calc-fn
        (reduce +)))
 
-(sum-file parse-input calc "../aoc/2025/day06/resources/test.txt")
-(sum-file parse-input calc "../aoc/2025/day06/resources/input.txt")
-(sum-file parse-input-vertical calc-2 "../aoc/2025/day06/resources/test.txt")
-(sum-file parse-input-vertical calc-2 "../aoc/2025/day06/resources/input.txt")
+(sum-file parse-input calc "2025/day06/resources/test.txt")
+(sum-file parse-input calc "2025/day06/resources/input.txt")
+(sum-file parse-input-vertical calc-2 "2025/day06/resources/test.txt")
+(sum-file parse-input-vertical calc-2 "2025/day06/resources/input.txt")

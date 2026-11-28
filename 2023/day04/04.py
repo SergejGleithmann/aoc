@@ -1,10 +1,10 @@
 import re
 
 
-with open("aoc/2023/day04/data.txt", "r") as file:
+with open("2023/day04/data.txt", "r") as file:
     data = file.readlines()
 
-with open("aoc/2023/day04/test.txt", "r") as file:
+with open("2023/day04/test.txt", "r") as file:
     test = file.readlines()
 
 

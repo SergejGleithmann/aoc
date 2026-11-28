@@ -2,10 +2,10 @@ from collections import Counter
 from enum import Enum, IntEnum
 
 
-with open("aoc/2023/day07/data.txt", "r") as file:
+with open("2023/day07/data.txt", "r") as file:
     data = file.readlines()
 
-with open("aoc/2023/day07/test.txt", "r") as file:
+with open("2023/day07/test.txt", "r") as file:
     test = file.readlines()
 
 Handtype = IntEnum(

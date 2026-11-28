@@ -1,2 +1,21 @@
+# Puzzle inputs (AoC asks not to publish them)
 input.txt
 data.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Node / ClojureScript (nbb)
+node_modules/
+.nbb/
+
+# Clojure tooling
+.cpcache/
+.calva/
+.nrepl-port
+.clj-kondo/.cache/
+.lsp/.cache/
+target/

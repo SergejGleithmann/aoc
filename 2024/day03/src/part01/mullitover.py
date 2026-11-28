@@ -1,7 +1,7 @@
 import re
 import operator
 
-with open("aoc/2024/day03/resources/data.txt", "r") as file:
+with open("2024/day03/resources/data.txt", "r") as file:
     data = file.read()
 
 

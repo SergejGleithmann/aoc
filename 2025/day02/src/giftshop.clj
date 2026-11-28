@@ -1,7 +1,7 @@
 (require '[clojure.string :as str])
 
 (def raw-data (->
-               "../aoc/2025/day02/resources/input.txt"
+               "2025/day02/resources/input.txt"
                slurp
                (str/split #",")))
 

@@ -20,10 +20,10 @@ def parse_input(data: str) -> tuple[keylock, keylock]:
     return keys, locks
 
 
-with open("aoc/2024/day25/resources/data.txt", "r") as file:
+with open("2024/day25/resources/data.txt", "r") as file:
     KEYS, LOCKS = parse_input(file.read())
 
-""" with open("aoc/2024/day25/resources/test.txt", "r") as file:
+""" with open("2024/day25/resources/test.txt", "r") as file:
     KEYS, LOCKS = parse_input(file.read()) """
 
 

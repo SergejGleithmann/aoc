@@ -35,12 +35,12 @@ class Map(list[list[str]]):
         return "\n".join(["".join(row) for row in self])
 
 
-with open("aoc/2024/day18/resources/data.txt", "r") as file:
+with open("2024/day18/resources/data.txt", "r") as file:
     data = file.readlines()
 DIM = Point((71, 71))
 END = Point((70, 70))
 
-""" with open("aoc/2024/day18/resources/test.txt", "r") as file:
+""" with open("2024/day18/resources/test.txt", "r") as file:
     data = file.readlines()
 DIM = Point((71, 71))
 END = Point((70, 70)) """

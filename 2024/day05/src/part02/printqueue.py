@@ -2,10 +2,10 @@ from typing import List, Tuple
 from functools import cmp_to_key
 
 
-with open("aoc/2024/day05/resources/data.txt", "r") as file:
+with open("2024/day05/resources/data.txt", "r") as file:
     data = file.read()
 """ 
-with open("aoc/2024/day05/resources/test.txt", "r") as file:
+with open("2024/day05/resources/test.txt", "r") as file:
     data = file.read()
  """
 

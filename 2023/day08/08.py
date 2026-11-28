@@ -18,10 +18,10 @@ def parse(s):
     )
 
 
-with open("aoc/2023/day08/data.txt", "r") as file:
+with open("2023/day08/data.txt", "r") as file:
     data = parse(file.read())
 
-with open("aoc/2023/day08/test.txt", "r") as file:
+with open("2023/day08/test.txt", "r") as file:
     test = parse(file.read())
 
 

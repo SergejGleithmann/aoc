@@ -1,4 +1,4 @@
-with open("aoc/2021/day06/resources/data.txt", "r") as file:
+with open("2021/day06/resources/data.txt", "r") as file:
     data = file.read()
 
 fish = [int(n) for n in data.strip().split(",") if n in "0123456789"]

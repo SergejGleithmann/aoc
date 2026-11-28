@@ -1,7 +1,7 @@
 from functools import reduce
 import re
 
-with open("aoc/2023/day06/data.txt", "r") as file:
+with open("2023/day06/data.txt", "r") as file:
     data = file.read()
 
 

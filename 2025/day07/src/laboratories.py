@@ -1,8 +1,8 @@
-with open("aoc/2025/day07/resources/input.txt", "r") as file:
+with open("2025/day07/resources/input.txt", "r") as file:
     data = file.readlines()
 
 
-with open("aoc/2025/day07/resources/test.txt", "r") as file:
+with open("2025/day07/resources/test.txt", "r") as file:
     test = file.readlines()
 
 

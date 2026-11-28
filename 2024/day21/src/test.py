@@ -2,7 +2,7 @@ import sys
 from functools import cache
 from itertools import permutations
 
-with open("aoc/2024/day21/resources/data.txt", "r") as file:
+with open("2024/day21/resources/data.txt", "r") as file:
     data = file.readlines()
 
 codes = [line.strip() for line in data]

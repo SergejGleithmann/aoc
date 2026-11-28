@@ -3,11 +3,11 @@ import re
 from copy import copy
 
 
-with open("aoc/2024/day17/resources/data.txt", "r") as file:
+with open("2024/day17/resources/data.txt", "r") as file:
     data = file.read()
 
 
-""" with open("aoc/2024/day17/resources/test.txt", "r") as file:
+""" with open("2024/day17/resources/test.txt", "r") as file:
     data = file.read() """
 
 str_reg, str_program = data.split("\n\n")

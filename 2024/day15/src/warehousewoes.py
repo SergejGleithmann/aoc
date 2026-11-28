@@ -34,11 +34,11 @@ DIRS = {
 }
 
 
-with open("aoc/2024/day15/resources/data.txt", "r") as file:
+with open("2024/day15/resources/data.txt", "r") as file:
     data = file.read()
 
 
-""" with open("aoc/2024/day15/resources/test.txt", "r") as file:
+""" with open("2024/day15/resources/test.txt", "r") as file:
     data = file.read() """
 
 ### Preprocessing

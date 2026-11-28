@@ -35,7 +35,7 @@ def load_hands(file_path):
         return {h: int(b) for h, b in re.findall(r"(\w{5}) (\d+)", file.read())}
 
 
-file_path = "aoc/2023/day07/data.txt"
+file_path = "2023/day07/data.txt"
 hands = load_hands(file_path)
 print("Total Winnings Part 1:", calculate_total_winnings(hands, "23456789TJQKA"))
 print("Total Winnings Part 2:", calculate_total_winnings(hands, "J23456789TQKA", True))

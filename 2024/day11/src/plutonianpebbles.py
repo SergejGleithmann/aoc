@@ -3,10 +3,10 @@ from functools import reduce
 from typing import List, Set, Tuple
 
 
-with open("aoc/2024/day11/resources/data.txt", "r") as file:
+with open("2024/day11/resources/data.txt", "r") as file:
     data = file.read()
 
-""" with open("aoc/2024/day11/resources/test.txt", "r") as file:
+""" with open("2024/day11/resources/test.txt", "r") as file:
     data = file.read() """
 
 stones = [int(n) for n in data.strip().split(" ")]

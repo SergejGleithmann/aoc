@@ -10,8 +10,8 @@ from batgrl.colors import Color
 from batgrl.gadgets.scroll_view import ScrollView
 from batgrl.gadgets.slider import Slider
 from batgrl.gadgets.tabs import Tabs
-from aoc.aoc_utils.theme import AOC_THEME, AocButton, AocText
-from aoc.aoc_utils.two_d import Point, Map
+from aoc_utils.theme import AOC_THEME, AocButton, AocText
+from aoc_utils.two_d import Point, Map
 
 
 BROWN = Color.from_hex("44361e")
@@ -29,11 +29,11 @@ class Map(np.ndarray[str]):
     pass
 
 
-with open("aoc/2024/day15/resources/data.txt", "r") as file:
+with open("2024/day15/resources/data.txt", "r") as file:
     data = file.read()
 
 
-""" with open("aoc/2024/day15/resources/test.txt", "r") as file:
+""" with open("2024/day15/resources/test.txt", "r") as file:
     data = file.read() """
 
 ### Preprocessing

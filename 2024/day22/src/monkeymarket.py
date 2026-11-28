@@ -5,7 +5,7 @@ sys.setrecursionlimit(3000)
 
 type delta = tuple[int, int, int, int]
 
-with open("aoc/2024/day22/resources/data.txt", "r") as file:
+with open("2024/day22/resources/data.txt", "r") as file:
     data = [int(line.strip()) for line in file.readlines()]
 
 

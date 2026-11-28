@@ -35,10 +35,10 @@ class Map[X](list[list[X]]):
         return "\n".join(["".join(map(str, row)) for row in self])
 
 
-with open("aoc/2024/day20/resources/data.txt", "r") as file:
+with open("2024/day20/resources/data.txt", "r") as file:
     data = file.readlines()
 
-with open("aoc/2024/day20/resources/test.txt", "r") as file:
+with open("2024/day20/resources/test.txt", "r") as file:
     data = file.readlines()
 
 

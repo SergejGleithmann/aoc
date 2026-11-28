@@ -1,8 +1,8 @@
 import networkx as nx
 
-with open("aoc/2024/day23/resources/data.txt", "r") as file:
+with open("2024/day23/resources/data.txt", "r") as file:
     data = [frozenset(line.strip().split("-")) for line in file.readlines()]
-with open("aoc/2024/day23/resources/test.txt", "r") as file:
+with open("2024/day23/resources/test.txt", "r") as file:
     test = [frozenset(line.strip().split("-")) for line in file.readlines()]
 print(test)
 

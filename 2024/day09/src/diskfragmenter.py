@@ -2,7 +2,7 @@ import time
 from typing import Any, Callable, List, Tuple
 
 
-with open("aoc/2024/day09/resources/data.txt", "r") as file:
+with open("2024/day09/resources/data.txt", "r") as file:
     data = file.readline()
 
 record = [int(d) for d in data if d != "\n"]

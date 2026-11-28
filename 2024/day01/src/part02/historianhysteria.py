@@ -1,7 +1,7 @@
 from typing import Dict, List
 
 
-with open("aoc/2024/day01/resources/data.txt", "r") as file:
+with open("2024/day01/resources/data.txt", "r") as file:
     data = file.read()
 
 df = map(

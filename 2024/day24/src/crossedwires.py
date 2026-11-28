@@ -20,7 +20,7 @@ def parse_input(file) -> tuple[dict[str, bool], dict[str, tuple[str, str, str]]]
     }
 
 
-with open("aoc/2024/day24/resources/data.txt", "r") as file:
+with open("2024/day24/resources/data.txt", "r") as file:
     INIT, RULES = parse_input(file.read())
 
 INLEN = 45

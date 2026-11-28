@@ -5,10 +5,10 @@ from typing import Dict, List, Self, Tuple
 import numpy as np
 
 
-with open("aoc/2024/day13/resources/data.txt", "r") as file:
+with open("2024/day13/resources/data.txt", "r") as file:
     data = file.read()
 
-""" with open("aoc/2024/day13/resources/test.txt", "r") as file:
+""" with open("2024/day13/resources/test.txt", "r") as file:
     data = file.read() """
 
 

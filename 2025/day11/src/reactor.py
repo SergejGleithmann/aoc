@@ -7,13 +7,13 @@ def parse(s: str) -> tuple[str, list[str]]:
     return start, ends.strip().split(" ")
 
 
-with open("aoc/2025/day11/resources/input.txt", "r") as file:
+with open("2025/day11/resources/input.txt", "r") as file:
     data = {start: ends for start, ends in map(parse, file.readlines())}
 
-with open("aoc/2025/day11/resources/test-a.txt", "r") as file:
+with open("2025/day11/resources/test-a.txt", "r") as file:
     testa = {start: ends for start, ends in map(parse, file.readlines())}
 
-with open("aoc/2025/day11/resources/test-b.txt", "r") as file:
+with open("2025/day11/resources/test-b.txt", "r") as file:
     testb = {start: ends for start, ends in map(parse, file.readlines())}
 
 

@@ -11,11 +11,11 @@ def parse(s: str) -> dict[str, list[bool] | list[int]]:
     }
 
 
-with open("aoc/2025/day10/resources/input.txt", "r") as file:
+with open("2025/day10/resources/input.txt", "r") as file:
     data = [parse(line) for line in file.readlines()]
 
 
-with open("aoc/2025/day10/resources/test.txt", "r") as file:
+with open("2025/day10/resources/test.txt", "r") as file:
     test = [parse(line) for line in file.readlines()]
 
 

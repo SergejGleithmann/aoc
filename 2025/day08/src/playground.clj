@@ -58,8 +58,8 @@
        (connected-components #{})
        (count-connected-components)))
 
-(part-a 10 "../aoc/2025/day08/resources/test.txt")
-(part-a 1000 "../aoc/2025/day08/resources/input.txt")
+(part-a 10 "2025/day08/resources/test.txt")
+(part-a 1000 "2025/day08/resources/input.txt")
 
 (defn part-b [path]
   (let [data (parse-input path)
@@ -71,5 +71,5 @@
          (reduce *))))
 
 
-(part-b "../aoc/2025/day08/resources/test.txt")
-(part-b "../aoc/2025/day08/resources/input.txt")
+(part-b "2025/day08/resources/test.txt")
+(part-b "2025/day08/resources/input.txt")

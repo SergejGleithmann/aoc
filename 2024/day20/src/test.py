@@ -2,7 +2,7 @@ from itertools import combinations
 
 grid = {
     i + j * 1j: c
-    for i, r in enumerate(open("aoc/2024/day18/resources/data.txt"))
+    for i, r in enumerate(open("2024/day18/resources/data.txt"))
     for j, c in enumerate(r)
     if c != "#"
 }

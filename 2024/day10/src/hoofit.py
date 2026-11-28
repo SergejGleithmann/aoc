@@ -2,10 +2,10 @@ from functools import reduce
 from typing import List, Set, Tuple
 
 
-with open("aoc/2024/day10/resources/data.txt", "r") as file:
+with open("2024/day10/resources/data.txt", "r") as file:
     data = file.readlines()
 
-""" with open("aoc/2024/day10/resources/test.txt", "r") as file:
+""" with open("2024/day10/resources/test.txt", "r") as file:
     data = file.readlines() """
 
 map = [[int(pos) for pos in line if pos != "\n"] for line in data]

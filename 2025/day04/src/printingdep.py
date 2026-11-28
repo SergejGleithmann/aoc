@@ -3,11 +3,11 @@ import os
 from typing import Callable, TypeVar, Generic
 
 
-with open("aoc/2025/day04/resources/input.txt", "r") as file:
+with open("2025/day04/resources/input.txt", "r") as file:
     data = file.read()
 
 
-with open("aoc/2025/day04/resources/test.txt", "r") as file:
+with open("2025/day04/resources/test.txt", "r") as file:
     test = file.read()
 
 

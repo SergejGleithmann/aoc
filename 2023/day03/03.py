@@ -3,9 +3,9 @@ import re
 from typing import Dict, List, Tuple
 
 
-with open("aoc/2023/day03/data.txt", "r") as file:
+with open("2023/day03/data.txt", "r") as file:
     data = file.readlines()
-with open("aoc/2023/day03/test.txt", "r") as file:
+with open("2023/day03/test.txt", "r") as file:
     test = file.readlines()
 
 df = [line.strip() for line in data if line != "\n"]

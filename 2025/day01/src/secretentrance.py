@@ -1,4 +1,4 @@
-with open("aoc/2025/day01/resources/input.txt", "r") as file:
+with open("2025/day01/resources/input.txt", "r") as file:
     data = file.read()
 
 data = [(-1 if x[0] == "L" else 1) * int(x[1:]) for x in data.split("\n") if len(x) > 0]

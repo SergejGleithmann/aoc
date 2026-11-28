@@ -1,9 +1,9 @@
 from typing import List, Self, Set, Tuple
 
 
-with open("aoc/2024/day08/resources/data.txt", "r") as file:
+with open("2024/day08/resources/data.txt", "r") as file:
     data = file.readlines()
-""" with open("aoc/2024/day08/resources/test2.txt", "r") as file:
+""" with open("2024/day08/resources/test2.txt", "r") as file:
     data = file.readlines() """
 
 field = [[*line.strip()] for line in data]

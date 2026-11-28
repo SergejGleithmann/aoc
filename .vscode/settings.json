@@ -1,0 +1,9 @@
+{
+    "python.analysis.typeCheckingMode": "off",
+    // Solutions open inputs relative to the repo root and import aoc_utils from it.
+    "python.terminal.executeInFileDir": false,
+    "python.analysis.extraPaths": ["${workspaceFolder}"],
+    "terminal.integrated.env.windows": { "PYTHONPATH": "${workspaceFolder}" },
+    "terminal.integrated.env.linux": { "PYTHONPATH": "${workspaceFolder}" },
+    "terminal.integrated.env.osx": { "PYTHONPATH": "${workspaceFolder}" }
+}

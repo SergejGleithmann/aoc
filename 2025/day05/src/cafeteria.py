@@ -16,11 +16,11 @@ def parse(s: str) -> tuple[list[str]]:
     return fresh, available
 
 
-with open("aoc/2025/day05/resources/input.txt", "r") as file:
+with open("2025/day05/resources/input.txt", "r") as file:
     data = parse(file.read())
 
 
-with open("aoc/2025/day05/resources/test.txt", "r") as file:
+with open("2025/day05/resources/test.txt", "r") as file:
     test = parse(file.read())
 
 

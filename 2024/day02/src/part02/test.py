@@ -30,7 +30,7 @@ def count_reports(reports, removal=False):
     return safe_counter
 
 
-""" with open("aoc/2024/day02/resources/data.txt") as f:
+""" with open("2024/day02/resources/data.txt") as f:
     lines = f.read().splitlines()
     int_lines = [[int(item) for item in line.split()] for line in lines]
     print("Part 1, The number of safe reports are:", count_reports(int_lines))

@@ -16,7 +16,7 @@ def build_design(design):
     return total
 
 
-with open("aoc/2024/day19/resources/data.txt", "r") as f:
+with open("2024/day19/resources/data.txt", "r") as f:
     in1, in2 = f.read().split("\n\n")
 
 patterns = re.findall(r"\w+", in1)

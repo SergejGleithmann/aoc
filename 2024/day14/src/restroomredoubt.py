@@ -16,11 +16,11 @@ class Point(tuple):
         return Point(x % y for x, y in zip(self, other))
 
 
-with open("aoc/2024/day14/resources/data.txt", "r") as file:
+with open("2024/day14/resources/data.txt", "r") as file:
     data = file.readlines()
 dim = Point((101, 103))
 
-""" with open("aoc/2024/day14/resources/test.txt", "r") as file:
+""" with open("2024/day14/resources/test.txt", "r") as file:
     data = file.readlines()
 dim = Point((11, 7)) """
 
