@@ -20,8 +20,14 @@ Puzzle inputs (`input.txt`, `data.txt`) are git-ignored. Download your own into
 ## Setup
 
 ```sh
-npm install        # nbb (ClojureScript), tsx + typescript (JS/TS)
+python -m venv .venv
+.venv\Scripts\activate     # Linux/macOS: source .venv/bin/activate
+pip install -e .           # deps from pyproject.toml + aoc_utils (editable)
+
+npm install                # nbb (ClojureScript), tsx + typescript (JS/TS)
 ```
+
+VS Code picks up `.venv` automatically (see `.vscode/settings.json`).
 
 | Language      | Run                                                   |
 |---------------|-------------------------------------------------------|
@@ -31,6 +37,3 @@ npm install        # nbb (ClojureScript), tsx + typescript (JS/TS)
 | JS / TS       | `npx tsx path/to/x.ts`                                |
 | R             | `Rscript 2025/day01/src/secretentrance.r`             |
 | Prolog        | `swipl` (run from the file's `src/` folder)           |
-
-Python imports `aoc_utils` from the repo root. VS Code sets `PYTHONPATH` for its
-terminals (see `.vscode/settings.json`). Elsewhere, set `PYTHONPATH=.` yourself.

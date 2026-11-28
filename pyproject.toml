@@ -1,0 +1,19 @@
+[project]
+name = "aoc"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "networkx",
+    "z3-solver",
+    "batgrl>=0.51",  # aoc_utils/theme.py uses the dict-based ColorTheme API
+    "ipykernel",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+# Installs aoc_utils into the venv (editable), so `from aoc_utils...` works anywhere.
+[tool.setuptools]
+packages = ["aoc_utils"]

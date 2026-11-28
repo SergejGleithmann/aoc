@@ -19,3 +19,5 @@ node_modules/
 .clj-kondo/.cache/
 .lsp/.cache/
 target/
+*.egg-info/
+*.log

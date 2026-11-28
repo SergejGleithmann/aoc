@@ -3,33 +3,65 @@ from batgrl.gadgets.behaviors.button_behavior import ButtonBehavior
 from batgrl.gadgets.behaviors.themable import Themable
 from batgrl.gadgets.behaviors.toggle_button_behavior import ToggleButtonBehavior
 from batgrl.gadgets.text import Text
+from batgrl.text_tools import Style
 
-AOC_THEME = ColorTheme(
-    primary={"fg": "cccccc", "bg": "0f0f23"},
-    text_pad_line_highlight={"fg": "cccccc", "bg": "161633"},
-    text_pad_selection_highlight={"fg": "eff8fe", "bg": "0078d7"},
-    textbox_primary={"fg": "9d9da0", "bg": "10101a"},
-    textbox_selection_highlight={"fg": "eff8fe", "bg": "0078d7"},
-    textbox_placeholder={"fg": "3b3b3b", "bg": "10101a"},
-    button_normal={"fg": "009900", "bg": "0f0f23"},
-    button_hover={"fg": "99ff99", "bg": "0f0f23"},
-    button_press={"fg": "99ff99", "bg": "0f0f23"},
-    progress_bar={"fg": "cccccc", "bg": "0f0f23"},
-    scroll_view_scrollbar="111121",
-    scroll_view_indicator_normal="6f6f78",
-    scroll_view_indicator_hover="5c5c65",
-    scroll_view_indicator_press="3a3a44",
-    markdown_block_code_background="10101a",
-    titlebar_normal={"fg": "99ff99", "bg": "0f0f23"},
-    titlebar_inactive={"fg": "009900", "bg": "0f0f23"},
-)
+AOC_THEME: ColorTheme = {
+    "primary_fg": "#cccccc",
+    "primary_bg": "#0f0f23",
+    "text_pad_line_highlight_fg": "#cccccc",
+    "text_pad_line_highlight_bg": "#161633",
+    "text_pad_selection_highlight_fg": "#eff8fe",
+    "text_pad_selection_highlight_bg": "#0078d7",
+    "textbox_primary_fg": "#9d9da0",
+    "textbox_primary_bg": "#10101a",
+    "textbox_selection_highlight_fg": "#eff8fe",
+    "textbox_selection_highlight_bg": "#0078d7",
+    "textbox_placeholder_fg": "#3b3b3b",
+    "textbox_placeholder_bg": "#10101a",
+    "button_normal_fg": "#009900",
+    "button_normal_bg": "#0f0f23",
+    "button_hover_fg": "#99ff99",
+    "button_hover_bg": "#0f0f23",
+    "button_press_fg": "#99ff99",
+    "button_press_bg": "#0f0f23",
+    "progress_bar_fg": "#cccccc",
+    "progress_bar_bg": "#0f0f23",
+    "scroll_view_scrollbar": "#111121",
+    "scroll_view_indicator_normal": "#6f6f78",
+    "scroll_view_indicator_hover": "#5c5c65",
+    "scroll_view_indicator_press": "#3a3a44",
+    "markdown_block_code_bg": "#10101a",
+    "titlebar_normal_fg": "#99ff99",
+    "titlebar_normal_bg": "#0f0f23",
+    "titlebar_inactive_fg": "#009900",
+    "titlebar_inactive_bg": "#0f0f23",
+}
+"""Advent of Code colors. Missing keys fall back to batgrl's default theme."""
 
 
-class AocButton(Themable, ButtonBehavior, Text):
+class _AocButtonColors:
+    """Shared button painting for AocButton and AocToggle."""
+
+    def _paint(self, state: str, bold: bool):
+        self.canvas["fg_color"] = self.get_color(f"button_{state}_fg")
+        self.canvas["bg_color"] = self.get_color(f"button_{state}_bg")
+        self.canvas["style"] = Style.BOLD if bold else Style.NO_STYLE
+
+    def update_normal(self):
+        self._paint("normal", bold=False)
+
+    def update_hover(self):
+        self._paint("hover", bold=True)
+
+    def update_down(self):
+        self._paint("press", bold=True)
+
+
+class AocButton(_AocButtonColors, Themable, ButtonBehavior, Text):
     def __init__(self, label: str, callback, **kwargs):
         super().__init__(**kwargs)
-        self.default_fg_color = self.color_theme.primary.fg
-        self.default_bg_color = self.color_theme.primary.bg
+        self.default_fg_color = self.get_color("primary_fg")
+        self.default_bg_color = self.get_color("primary_bg")
         self.set_text(f"[{label}]")
         self.callback = callback
 
@@ -41,25 +73,15 @@ class AocButton(Themable, ButtonBehavior, Text):
         else:
             self.update_down()
 
-    def update_normal(self):
-        self.canvas["fg_color"] = self.color_theme.button_normal.fg
-        self.canvas["bg_color"] = self.color_theme.button_normal.bg
-        self.canvas["bold"] = False
-
-    def update_hover(self):
-        self.canvas["fg_color"] = self.color_theme.button_hover.fg
-        self.canvas["bg_color"] = self.color_theme.button_hover.bg
-        self.canvas["bold"] = True
-
     def on_release(self):
         self.callback()
 
 
-class AocToggle(Themable, ToggleButtonBehavior, Text):
+class AocToggle(_AocButtonColors, Themable, ToggleButtonBehavior, Text):
     def __init__(self, label, callback, **kwargs):
         super().__init__(**kwargs)
-        self.default_fg_color = self.color_theme.primary.fg
-        self.default_bg_color = self.color_theme.primary.bg
+        self.default_fg_color = self.get_color("primary_fg")
+        self.default_bg_color = self.get_color("primary_bg")
         self.set_text(f"[ ] {label}")
         self.callback = callback
 
@@ -76,21 +98,11 @@ class AocToggle(Themable, ToggleButtonBehavior, Text):
         else:
             self.update_off()
 
-    def update_normal(self):
-        self.canvas["fg_color"] = self.color_theme.button_normal.fg
-        self.canvas["bg_color"] = self.color_theme.button_normal.bg
-        self.canvas["bold"] = False
-
-    def update_hover(self):
-        self.canvas["fg_color"] = self.color_theme.button_hover.fg
-        self.canvas["bg_color"] = self.color_theme.button_hover.bg
-        self.canvas["bold"] = True
-
     def update_on(self):
-        self.canvas[0, 1]["char"] = "x"
+        self.chars[0, 1] = "x"
 
     def update_off(self):
-        self.canvas[0, 1]["char"] = " "
+        self.chars[0, 1] = " "
 
     def on_release(self):
         super().on_release()
@@ -99,10 +111,10 @@ class AocToggle(Themable, ToggleButtonBehavior, Text):
 
 class AocText(Themable, Text):
     def update_theme(self):
-        self.default_fg_color = self.color_theme.primary.fg
-        self.default_bg_color = self.color_theme.primary.bg
-        self.canvas["fg_color"] = self.color_theme.primary.fg
-        self.canvas["bg_color"] = self.color_theme.primary.bg
+        self.default_fg_color = self.get_color("primary_fg")
+        self.default_bg_color = self.get_color("primary_bg")
+        self.canvas["fg_color"] = self.get_color("primary_fg")
+        self.canvas["bg_color"] = self.get_color("primary_bg")
 
 
 if __name__ == "__main__":
@@ -131,10 +143,10 @@ if __name__ == "__main__":
         delay: float,
         start_color: Color,
         end_color: Color,
-        canvas,
+        canvas: Text,
     ):
-        chars = canvas["char"]
-        colors = canvas["fg_color"]
+        chars = canvas.chars
+        colors = canvas.canvas["fg_color"]
 
         if kind == "blink":
             while True:
@@ -143,8 +155,8 @@ if __name__ == "__main__":
                 colors[chars == ornament] = end_color
                 await asyncio.sleep(delay * 20)
         else:
-            grad = gradient(start_color, end_color, 10)
-            grad += gradient(end_color, start_color, 10)
+            grad = gradient(start_color, end_color, n=10)
+            grad += gradient(end_color, start_color, n=10)
             i = 0
             while True:
                 colors[chars == ornament] = grad[i]
@@ -156,12 +168,12 @@ if __name__ == "__main__":
         async def on_start(self):
             tree = Text(is_transparent=True)
             tree.set_text(TREE)
-            chars = tree.canvas["char"]
+            chars = tree.chars
             colors = tree.canvas["fg_color"]
-            bolds = tree.canvas["bold"]
+            styles = tree.canvas["style"]
             colors[np.isin(chars, (">", "<"))] = GREEN
             colors[np.isin(chars, ("|", "_"))] = TRUNK
-            bolds[np.isin(chars, ("*", "@", "O", "o", "_", "|"))] = True
+            styles[np.isin(chars, ("*", "@", "O", "o", "_", "|"))] = Style.BOLD
             colors[np.isin(chars, ("*", "@", "O", "o"))] = OFF
 
             tasks = []
@@ -175,7 +187,7 @@ if __name__ == "__main__":
                             random() / 10,
                             random_color(),
                             random_color(),
-                            tree.canvas,
+                            tree,
                         )
                         tasks.append(asyncio.create_task(coro))
                 else:
