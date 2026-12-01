@@ -1,10 +1,10 @@
 [
   {
     "lang": {
-      "codemirror": "r",
-      "name": "R"
+      "codemirror": "sql",
+      "name": "SQL"
     },
-    "path": "2026/day01/src/unknown.r",
+    "path": "2026/day01/src/labels.sql",
     "completed": false
   }
 ]
