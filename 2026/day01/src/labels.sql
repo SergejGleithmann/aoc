@@ -22,4 +22,4 @@ SELECT CAST(ROUND(POW(2, SUM(LOG(2, label)))) AS INTEGER) FROM (
 );
 
 -- POOR MANS MULT:
---SELECT LOG(2, POW(2, 4)) FROM things limit 1;
+-- ROUND(LOG(2, POW(2, x)))
