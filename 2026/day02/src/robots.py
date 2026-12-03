@@ -1,22 +1,20 @@
-ORDER = "roygbv"
+ORDER: str = "roygbv"
 
-waypoints = dict(zip(ORDER, range(len(ORDER))))
+waypoints: dict[str, int] = dict(zip(ORDER, range(len(ORDER))))
 
 with open("2026/day02/resources/input.txt", "r") as file:
-    data = [waypoints[x] for x in file.read() if x != "\n"]
+    data: list[int] = [waypoints[x] for x in file.read() if x != "\n"]
 
 
 ## PART 1
-def step(origin, destination):
-    if origin < destination:
-        return destination - origin
-    else:
-        return destination + len(ORDER) - origin
+def step(origin: int, destination: int):
+    res: int = (destination + len(ORDER) - origin) % len(ORDER)
+    return res if res != 0 else len(ORDER)
 
 
-def total_steps(data):
-    state = 0
-    steps = 0
+def total_steps(data: list[int]) -> int:
+    state: int = 0
+    steps: int = 0
     for i in data:
         steps += step(state, i)
         state = i
@@ -27,13 +25,10 @@ print(total_steps(data))
 
 
 ## PART 2
-def optimal(data):
-    occs = {}
+def optimal(data: list[int]) -> int:
+    occs: dict[int, int] = {}
     for i in data:
         occs[i] = occs.get(i, 0) + 1
-
-    state = 0
-    # assert len(occs.keys()) == len(ORDER)
     return sum([6 * x for x in occs.values()]) - len(occs.keys())
 
 

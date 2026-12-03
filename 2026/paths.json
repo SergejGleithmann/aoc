@@ -5,6 +5,22 @@
       "name": "SQL"
     },
     "path": "2026/day01/src/labels.sql",
-    "completed": false
+    "completed": true
+  },
+  {
+    "lang": {
+      "codemirror": "sql",
+      "name": "SQL"
+    },
+    "path": "2026/day02/src/robots.py",
+    "completed": true
+  },
+  {
+    "lang": {
+      "codemirror": "py",
+      "name": "Python"
+    },
+    "path": "2026/day03/src/forest.py",
+    "completed": true
   }
 ]
