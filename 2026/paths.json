@@ -33,7 +33,7 @@
   },
   {
     "lang": {
-      "codemirror": "pl",
+      "codemirror": "prolog",
       "name": "Prolog"
     },
     "path": "2026/day05/src/microwave.pl",
