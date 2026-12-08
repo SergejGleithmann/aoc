@@ -54,5 +54,13 @@
     },
     "path": "2026/day07/src/shovel.pl",
     "completed": true
+  },
+  {
+    "lang": {
+      "codemirror": "prolog",
+      "name": "Prolog"
+    },
+    "path": "2026/day08/src/password.py",
+    "completed": true
   }
 ]
