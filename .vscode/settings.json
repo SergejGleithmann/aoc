@@ -1,5 +1,5 @@
 {
-    "python.analysis.typeCheckingMode": "off",
+    "python.analysis.typeCheckingMode": "standard",
     "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
     // Solutions open inputs relative to the repo root.
     "python.terminal.executeInFileDir": false,

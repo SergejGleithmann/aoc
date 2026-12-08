@@ -38,5 +38,21 @@
     },
     "path": "2026/day05/src/microwave.pl",
     "completed": true
+  },
+  {
+    "lang": {
+      "codemirror": "py",
+      "name": "Python"
+    },
+    "path": "2026/day06/src/wire.py",
+    "completed": false
+  },
+  {
+    "lang": {
+      "codemirror": "prolog",
+      "name": "Prolog"
+    },
+    "path": "2026/day07/src/shovel.pl",
+    "completed": true
   }
 ]
