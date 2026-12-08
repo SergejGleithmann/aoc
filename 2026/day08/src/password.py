@@ -11,12 +11,12 @@ def get(s: str, i: int) -> str:
         return s[i]
     else:
         o = i - len(s)
-        xl = int((math.sqrt(1 + 8 * o) - 1) // 2)
+        xl = int((math.sqrt(1 + 8 * o) - 1) // 2)  # Why tf is // float???
         d = o - xl * (xl + 1) // 2
         return get(s, 2 * xl - d)
 
 
-def pw(s: str, start: int, length, offset=False):
+def pw(s: str, start: int, length, offset=False) -> str:
     if offset:
         start += 100000000000000
     return "".join([get(s, i) for i in range(start - 1, start - 1 + length)])
