@@ -60,6 +60,14 @@
       "codemirror": "py",
       "name": "Python"
     },
+    "path": "2026/day08/src/password.py",
+    "completed": true
+  },
+  {
+    "lang": {
+      "codemirror": "py",
+      "name": "Python"
+    },
     "path": "2026/day09/src/parlor.py",
     "completed": false
   },
