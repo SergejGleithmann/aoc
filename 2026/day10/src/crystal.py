@@ -26,7 +26,7 @@ DIRS = [
 ]
 
 
-def get_all(f: Map, symbol="@") -> tuple[Point, ...]:
+def get_all(f: Map, symbol: str = "@") -> tuple[Point, ...]:
     return tuple(
         Point((x, y))
         for y, row in enumerate(f)
@@ -49,7 +49,7 @@ def bfs(f: Map, p: Point) -> int:
                     return length + 1
 
 
-def part1(data):
+def part1(data: list[Map]) -> int:
     res = 1
     for field in data:
         starts = get_all(field)
@@ -82,7 +82,7 @@ def bfs_parallel(f: Map, ps: tuple[Point, ...]) -> int:
     goals = list(get_all(f, "S"))
     dist = dist_to_goal(f, goals)
 
-    def h(state):
+    def h(state: tuple[Point, ...]) -> int | float:
         return max(dist.get(p, INF) for p in state)
 
     best = {ps: 0}
@@ -106,7 +106,7 @@ def bfs_parallel(f: Map, ps: tuple[Point, ...]) -> int:
     return 0
 
 
-def part2(data):
+def part2(data: list[Map]) -> int:
     res = 1
     for field in data:
         starts = get_all(field)
