@@ -78,5 +78,13 @@
     },
     "path": "2026/day10/src/crystal.py",
     "completed": true
+  },
+  {
+    "lang": {
+      "codemirror": "py",
+      "name": "Python"
+    },
+    "path": "2026/day11/src/calc.py",
+    "completed": false
   }
 ]
